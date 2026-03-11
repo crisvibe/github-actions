@@ -6,7 +6,8 @@
   "scripts": {
     "test": "jest",
     "format": "prettier --check .",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "prettier": "prettier --write ."
   },
   "repository": {
     "type": "git",
